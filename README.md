@@ -1,6 +1,6 @@
-# Shed Lab
+# ShedLab
 
-A product-preview website for Shed Lab, a jazz guitar and bass practice workspace, with a private online pilot. The interactive examples are silent illustrations of an experience in development.
+A product-preview website for ShedLab, a jazz guitar and bass practice workspace, with a private online pilot. The interactive examples are silent illustrations of an experience in development.
 
 ## Preview
 
