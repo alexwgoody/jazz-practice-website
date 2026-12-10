@@ -1,6 +1,6 @@
-# Jazz Practice
+# ShedLab
 
-A product-preview website for a jazz guitar and bass practice workspace. The interactive examples are silent illustrations of an experience in development.
+A product-preview website for ShedLab, a jazz guitar and bass practice workspace, with a private online pilot. The interactive examples are silent illustrations of an experience in development.
 
 ## Preview
 
@@ -23,3 +23,7 @@ Relative asset links support a project URL as well as a domain root. No reposito
 - `.gitignore`: local-file exclusions
 
 Typography uses system font families with fallbacks. The site loads no external fonts, tracking scripts or remote media. The hosting provider may keep its own access logs.
+
+## Keeping this in step
+
+The app repository (`alexwgoody/jazz-practice`) holds the facts this page draws on: `docs/product-facts.json`, the README and the user guide. When the app changes what a player can do, update the README and this page together. Check the text here with `python3 ops/docs_sync.py check --website <path to this folder>` from the app repository.
